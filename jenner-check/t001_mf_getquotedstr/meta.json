@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mf_getquotedstr",
+  "source_file": "macros/mf_getquotedstr.sas",
+  "source_blob_sha": "eab88395963376c2544d8a7080db6fbaa50e57a8",
+  "source_commit": "eac8f88d9bd38aac502e6c9ac357ad8bc91b7c5a",
+  "notes": "Macro copied verbatim; caller exercises default single-quote/comma path and a DLM=/QUOTE=D override against a short directory-name list, then prints the quoted result."
+}

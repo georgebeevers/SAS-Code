@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_direxist",
+  "source_file": "macros/direxist.sas",
+  "source_blob_sha": "bebbf9f46289330062ffa99d32550b10f65d7907",
+  "source_commit": "eac8f88d9bd38aac502e6c9ac357ad8bc91b7c5a",
+  "notes": "Both macros (DirExist and its own dir_message wrapper) copied verbatim; their hardcoded Windows demo paths swapped for the WORK library path (exists) and a made-up path (doesn't), exercising both branches of dir_message."
+}

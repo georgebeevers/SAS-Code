@@ -1,0 +1,49 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA mtg_customer_data
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote mtg_customer_data (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+5
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT FMT_BOOKID defined (2 ranges).
+NOTE: FORMAT FMT_PORTOFLIO defined (3 ranges).
+NOTE: FORMAT FMT_EMP_STATUS defined (6 ranges).
+NOTE: FORMAT FMT_FTB defined (2 ranges).
+NOTE: FORMAT FMT_INC_VERIFY defined (4 ranges).
+NOTE: FORMAT FMT_ORIG_CHAN defined (5 ranges).
+NOTE: FORMAT FMT_PROP_TYPE defined (8 ranges).
+NOTE: DATA temp
+
+
+NOTE: Wrote temp (5 rows, 64 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA temp_num
+
+
+NOTE: Read 5 rows from temp.
+NOTE: Wrote temp_num (5 rows, 66 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable count already exists on file WORK.MORTGAGES.
+NOTE: Table mortgages created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SORT data=mortgages
+
+NOTE: Read 5 rows from mortgages.
+NOTE: Wrote mortgages (5 rows, 68 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=mortgages
+
+NOTE: PROC PRINT completed: 5 observations printed, 7 variables
+/tmp/work/r_c2894c5488284e83befd083ad2ba0948/work/c01df6af-2fd4-47b8-ad36-ad73cf56b1cd

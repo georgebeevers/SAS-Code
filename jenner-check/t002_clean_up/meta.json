@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_clean_up",
+  "source_file": "macros/clean_up.sas",
+  "source_blob_sha": "c4f76826a930841da3549b3545198381b531c88e",
+  "source_commit": "eac8f88d9bd38aac502e6c9ac357ad8bc91b7c5a",
+  "notes": "Macro copied verbatim; caller builds a small scratch table, confirms it exists via EXIST(), calls their macro to delete it, then confirms EXIST() flips to 0."
+}
