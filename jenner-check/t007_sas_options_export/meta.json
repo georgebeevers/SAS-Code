@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sas_options_export",
+  "source_file": "sascode/sas_options_export.sas",
+  "source_blob_sha": "f2d05ddaa2e398c855ff3ad8fb943b9dd585f6fc",
+  "source_commit": "eac8f88d9bd38aac502e6c9ac357ad8bc91b7c5a",
+  "notes": "Script copied verbatim (fully self-contained: dictionary.* tables and PROC OPTIONS, no external data or paths); appended one small proc sql count so the run has an observable result beyond the log listing."
+}

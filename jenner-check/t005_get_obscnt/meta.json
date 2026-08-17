@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_get_obscnt",
+  "source_file": "macros/get_obscnt.sas",
+  "source_blob_sha": "c116d006950bb09aa933f8c0e8111ab5a528304d",
+  "source_commit": "eac8f88d9bd38aac502e6c9ac357ad8bc91b7c5a",
+  "notes": "Macro copied verbatim; caller mirrors its real usage in sascode/ad_query.sas (%do i=1 %to %get_obscnt(all_groups)) against a small mock LDAP-style group table instead of a live AD extract."
+}

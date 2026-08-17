@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sys_log_print",
+  "source_file": "macros/sys_log_print.sas",
+  "source_blob_sha": "d4cf14522a9f1da73701bc5d5940b17d1549ca9b",
+  "source_commit": "eac8f88d9bd38aac502e6c9ac357ad8bc91b7c5a",
+  "notes": "Macro copied verbatim; caller builds a small mock business-unit control table (same shape as business_units.csv referenced in data/sas_files.txt) and prints it via the macro's aligned dashes/header/data/dashes log format."
+}

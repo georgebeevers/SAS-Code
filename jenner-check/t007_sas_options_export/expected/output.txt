@@ -1,0 +1,286 @@
+
+Jenner System Options
+
+OBS=100
+     Specifies the last observation to process
+
+FIRSTOBS=1
+     Specifies the first observation to process
+
+MAXOBS=MAX
+     Hard ceiling on total observations read (security/testing)
+
+REPLACE=REPLACE
+     Specifies whether to replace permanent data sets
+
+YEARCUTOFF=1926
+     Specifies the first year of a 100-year span for two-digit year cutoff
+
+DATESTYLE=MDY
+     Specifies the sequence of month, day, and year for date parsing
+
+SORTSIZE=MAX
+     Specifies the memory available for sorting operations
+
+MEMSIZE=2G
+     Specifies the total memory available
+
+THREADS=CPU count
+     Specifies the number of parallel threads for processing
+
+BUFFERSIZE=8192
+     Specifies the batch size for processing
+
+CPUCOUNT=ACTUAL
+     Specifies how many processors concurrent processing may assume
+
+UTILLOC=System temp
+     Specifies the directory for spill files during sorting
+
+MERGENOBY=WARN
+     Controls behavior when MERGE is used without BY statement
+
+NOTES=
+     Specifies whether notes are written to the log
+
+SOURCE=
+     Specifies whether source statements are written to the log
+
+FULLSTIMER=FULLSTIMER
+     Specifies whether each step's timing note also reports memory usage
+
+ERRORS=20
+     Specifies the maximum number of observations for which error messages print
+
+COMPRESS=NO
+     Specifies whether to compress output data sets
+
+ENCODING=UTF-8
+     Specifies the default character set encoding
+
+XCMD=XCMD
+     Specifies whether host system commands are allowed
+
+XWAIT=XWAIT
+     Specifies whether to wait for host commands to complete
+
+TRAINLOC=
+     Specifies the location of text-analytics training data
+
+PRINTERPATH=
+     Specifies the destination printer for ODS PRINTER
+
+URL=
+     Specifies the base URL used by ODS HTML when generating relative references
+
+HTTPPROXY=
+     Specifies the HTTP proxy for outbound HTTP/HTTPS requests
+
+EMAILHOST=
+     Specifies the SMTP host for sending email
+
+EMAILID=
+     Specifies the email address used as the sender
+
+USER=
+     Specifies the current user name
+
+SSLCACERTDIR=
+     SSL trusted CA certificate directory
+
+SSLCALISTLOC=
+     SSL trusted CA certificate list file
+
+SSLCERTLOC=
+     SSL client certificate file
+
+SSLPVTKEYLOC=
+     SSL private key file
+
+
+
+Jenner System Options
+
+OBS=100
+     Specifies the last observation to process
+     Group:        INPUTCONTROL
+     Valid values: 0 to MAX
+     How set:      Options Statement or Config File
+
+FIRSTOBS=1
+     Specifies the first observation to process
+     Group:        INPUTCONTROL
+     Valid values: 1 to MAX
+     How set:      Default
+
+MAXOBS=MAX
+     Hard ceiling on total observations read (security/testing)
+     Group:        INPUTCONTROL
+     Valid values: 0 to MAX
+     How set:      Default
+
+REPLACE=REPLACE
+     Specifies whether to replace permanent data sets
+     Group:        DATAFILES
+     Valid values: REPLACE | NOREPLACE
+     How set:      Default
+
+YEARCUTOFF=1,926
+     Specifies the first year of a 100-year span for two-digit year cutoff
+     Group:        LANGUAGECONTROL
+     Valid values: 1582 to 19900
+     How set:      Default
+
+DATESTYLE=MDY
+     Specifies the sequence of month, day, and year for date parsing
+     Group:        LANGUAGECONTROL
+     Valid values: MDY | DMY | YMD
+     How set:      Options Statement or Config File
+
+SORTSIZE=MAX
+     Specifies the memory available for sorting operations
+     Group:        MEMORY
+     Valid values: 0 to MAX or nK | nM | nG
+     How set:      Default
+
+MEMSIZE=2G
+     Specifies the total memory available
+     Group:        MEMORY
+     Valid values: 0 to MAX or nK | nM | nG
+     How set:      Default
+
+THREADS=CPU count
+     Specifies the number of parallel threads for processing
+     Group:        PERFORMANCE
+     Valid values: 1 to 256
+     How set:      Default
+
+BUFFERSIZE=8,192
+     Specifies the batch size for processing
+     Group:        PERFORMANCE
+     Valid values: 1 to MAX
+     How set:      Default
+
+CPUCOUNT=ACTUAL
+     Specifies how many processors concurrent processing may assume
+     Group:        PERFORMANCE
+     Valid values: 1 to 1024 | ACTUAL
+     How set:      Default
+
+UTILLOC=System temp
+     Specifies the directory for spill files during sorting
+     Group:        SORT
+     How set:      Default
+
+MERGENOBY=WARN
+     Controls behavior when MERGE is used without BY statement
+     Group:        ERRORHANDLING
+     Valid values: WARN | ERROR | NOWARN
+     How set:      Options Statement or Config File
+
+NOTES=
+     Specifies whether notes are written to the log
+     Group:        LOGCONTROL
+     Valid values: NOTES | NONOTES
+     How set:      Options Statement or Config File
+
+SOURCE=
+     Specifies whether source statements are written to the log
+     Group:        LOGCONTROL
+     Valid values: SOURCE | NOSOURCE
+     How set:      Options Statement or Config File
+
+FULLSTIMER=FULLSTIMER
+     Specifies whether each step's timing note also reports memory usage
+     Group:        LOGCONTROL
+     Valid values: FULLSTIMER | NOFULLSTIMER
+     How set:      Options Statement or Config File
+
+ERRORS=20
+     Specifies the maximum number of observations for which error messages print
+     Group:        ERRORHANDLING
+     Valid values: 0 to MAX
+     How set:      Default
+
+COMPRESS=NO
+     Specifies whether to compress output data sets
+     Group:        DATAFILES
+     Valid values: NO | YES | CHAR | BINARY
+     How set:      Default
+
+ENCODING=UTF-8
+     Specifies the default character set encoding
+     Group:        DATAFILES
+     How set:      Default
+
+XCMD=XCMD
+     Specifies whether host system commands are allowed
+     Group:        HOSTCONTROL
+     Valid values: XCMD | NOXCMD
+     How set:      Default
+
+XWAIT=XWAIT
+     Specifies whether to wait for host commands to complete
+     Group:        HOSTCONTROL
+     Valid values: XWAIT | NOXWAIT
+     How set:      Default
+
+TRAINLOC=
+     Specifies the location of text-analytics training data
+     Group:        ENVIRONMENT
+     How set:      Default
+
+PRINTERPATH=
+     Specifies the destination printer for ODS PRINTER
+     Group:        ENVIRONMENT
+     How set:      Default
+
+URL=
+     Specifies the base URL used by ODS HTML when generating relative references
+     Group:        ENVIRONMENT
+     How set:      Default
+
+HTTPPROXY=
+     Specifies the HTTP proxy for outbound HTTP/HTTPS requests
+     Group:        ENVIRONMENT
+     How set:      Default
+
+EMAILHOST=
+     Specifies the SMTP host for sending email
+     Group:        ENVIRONMENT
+     How set:      Default
+
+EMAILID=
+     Specifies the email address used as the sender
+     Group:        ENVIRONMENT
+     How set:      Default
+
+USER=
+     Specifies the current user name
+     Group:        ENVIRONMENT
+     How set:      Default
+
+SSLCACERTDIR=
+     SSL trusted CA certificate directory
+     Group:        SSL
+     How set:      Default
+
+SSLCALISTLOC=
+     SSL trusted CA certificate list file
+     Group:        SSL
+     How set:      Default
+
+SSLCERTLOC=
+     SSL client certificate file
+     Group:        SSL
+     How set:      Default
+
+SSLPVTKEYLOC=
+     SSL private key file
+     Group:        SSL
+     How set:      Default
+
+
+option_count
+------------
+          49

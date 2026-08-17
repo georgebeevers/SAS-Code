@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_synthetic_mortgage_block",
+  "source_file": "sascode/Synthetic_block_create.sas",
+  "source_blob_sha": "f1b3b3e6e9c2cac13f5b127722bb63ad1add0137",
+  "source_commit": "eac8f88d9bd38aac502e6c9ac357ad8bc91b7c5a",
+  "notes": "Script copied verbatim except mtg_customer_data: normally built by the sibling synthetic_block_open_gov_data.sas from live UK Land Registry / SSA / postcode downloads, substituted here with a 5-row mock table sharing the same COUNT join key and representative customer columns (forename/surname/postcode). All format definitions, RandBetween logic, per-account array-driven synthetic mortgage generation, and the final join+dedup run exactly as written."
+}

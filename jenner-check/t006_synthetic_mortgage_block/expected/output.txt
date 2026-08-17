@@ -1,0 +1,9 @@
+
+      custid  forename  surname         book   product_type   mtg_acc_bal      orig_loan_amt
+------------  --------  -------  -----------  -------------  ------------  -----------------
+000137377906  Alice     Smith    Residential       Variable   £357,597.00  750953.7000000001
+000141585817  Carol     Evans    Residential       Variable   £231,350.00             485835
+000161385607  Emma      Wright   Residential          Fixed   £176,140.00             369894
+000190164357  David     Lee      Residential          Fixed    £69,813.00            76794.3
+000190876684  Bob       Jones    Residential  Interest Only   £242,208.00  266428.8000000001
+
